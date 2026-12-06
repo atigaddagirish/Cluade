@@ -1,1 +1,1 @@
-wrote /tmp/pub/stations.json ok={'aws': 2071, 'synop': 410, 'warnings': 62} warnings=62 bytes=112598
+wrote /tmp/pub/stations.json ok={'aws': 2071, 'synop': 410, 'warnings': 47} warnings=47 bytes=111963
