@@ -1,0 +1,86 @@
+{
+ "fetched_utc": "2026-12-19T15:44:33Z",
+ "site": {
+  "lat": 16.08790535475237,
+  "lon": 78.09998163768542,
+  "note": "Jogulamba Gadwal (TG); nearest IMD station Kurnool 43213"
+ },
+ "attribution": "Data (c) India Meteorological Department, Ministry of Earth Sciences, Govt. of India",
+ "sources": {
+  "current": {
+   "url": "https://city.imd.gov.in/citywx/citywxnew.php?id=43213",
+   "ok": true,
+   "data": [
+    {
+     "Station Name": "Kurnool",
+     "Date of Observation": "Dec 19, 2026",
+     "Past 24 hrs Rainfall (mm)": "NIL",
+     "Maximum Temp (C)": "33.8",
+     "Minimum Temp (C)": "21.8",
+     "Relative Humidity at 0830 IST (%)": "78",
+     "Relative Humidity at 1730 IST (%)": "39",
+     "Sunset (IST)": "17:50",
+     "Sunrise (IST)": "06:39",
+     "Todays Forecast": "Fog or Mist would occur in early morning",
+     "Source": "IMD public city weather page (citywxnew.php)"
+    }
+   ],
+   "via": "public city page (HTML)"
+  },
+  "forecast": {
+   "url": "https://city.imd.gov.in/citywx/citywxnew.php?id=43213",
+   "ok": true,
+   "data": [
+    {
+     "Date": "19-Dec",
+     "Min_Temp_C": "21.8",
+     "Max_Temp_C": "34.5",
+     "Weather_Forecast": "Fog or Mist would occur in early morning"
+    },
+    {
+     "Date": "20-Dec",
+     "Min_Temp_C": "20.9",
+     "Max_Temp_C": "33.6",
+     "Weather_Forecast": "Fog or Mist would occur in early morning"
+    },
+    {
+     "Date": "21-Dec",
+     "Min_Temp_C": "21.1",
+     "Max_Temp_C": "31.3",
+     "Weather_Forecast": "Fog or Mist would occur in early morning"
+    },
+    {
+     "Date": "22-Dec",
+     "Min_Temp_C": "20.6",
+     "Max_Temp_C": "33.5",
+     "Weather_Forecast": "Fog or Mist would occur in early morning"
+    },
+    {
+     "Date": "23-Dec",
+     "Min_Temp_C": "20.2",
+     "Max_Temp_C": "33.2",
+     "Weather_Forecast": "Fog or Mist would occur in early morning"
+    },
+    {
+     "Date": "24-Dec",
+     "Min_Temp_C": "20.1",
+     "Max_Temp_C": "33.9",
+     "Weather_Forecast": "Thunderstorm with squall"
+    },
+    {
+     "Date": "25-Dec",
+     "Min_Temp_C": "18.9",
+     "Max_Temp_C": "33.6",
+     "Weather_Forecast": "Thunderstorm with squall"
+    }
+   ],
+   "via": "public city page (HTML)"
+  },
+  "nowcast": {
+   "url": "https://mausam.imd.gov.in/api/nowcastapi.php?id=43213",
+   "ok": false,
+   "error": "HTTPError: HTTP Error 401: Unauthorized"
+  }
+ },
+ "any_ok": true
+}
